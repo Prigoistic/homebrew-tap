@@ -6,6 +6,8 @@ brew trust --cask prigoistic/tap/starling   # Homebrew 7 asks you to trust casks
 brew install --cask prigoistic/tap/starling
 ```
 
+To install the other app, use its name from the table in both `--cask` lines.
+
 | Cask | App |
 | --- | --- |
 | `starling` | [Starling](https://github.com/Prigoistic/starling): what's playing, in your Mac's notch |

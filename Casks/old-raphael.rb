@@ -4,7 +4,7 @@ cask "old-raphael" do
 
   url "https://github.com/Prigoistic/Raphael/releases/download/v#{version}/Raphael.dmg"
   name "Raphael"
-  desc "Searches saved agent conversations, memory files and notes on this Mac"
+  desc "Searches saved agent conversations, memory files and notes"
   homepage "https://github.com/Prigoistic/Raphael"
 
   livecheck do
