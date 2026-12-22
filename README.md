@@ -9,3 +9,4 @@ brew install --cask prigoistic/tap/starling
 | Cask | App |
 | --- | --- |
 | `starling` | [Starling](https://github.com/Prigoistic/starling): what's playing, in your Mac's notch |
+| `old-raphael` | [Raphael 0.1.0](https://github.com/Prigoistic/Raphael): the finished first version. Do not install it beside Raphael v2 |
